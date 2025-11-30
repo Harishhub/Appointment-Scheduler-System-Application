@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.UpdateDoctorController"
+      spacing="15" alignment="CENTER"
+      stylesheets="@ui/style.css"
+      styleClass="card">
+
+    <Label text="Update Doctor" styleClass="title-label"/>
+
+    <TextField fx:id="txtName" promptText="Doctor Name"/>
+    <TextField fx:id="txtSpec" promptText="Specialization"/>
+    <TextField fx:id="txtPhone" promptText="Phone Number"/>
+
+    <Button text="Update" styleClass="primary-button" onAction="#updateDoctor"/>
+</VBox>

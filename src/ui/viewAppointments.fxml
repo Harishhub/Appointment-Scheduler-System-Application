@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.ViewAppointmentsController"
+            prefWidth="1000" prefHeight="600"
+            style="-fx-background-color:#f1f4f9;">
+
+    <top>
+        <Label text="Appointments"
+               style="-fx-font-size:28; -fx-font-weight:bold; -fx-padding:20;"
+               BorderPane.alignment="CENTER" />
+    </top>
+
+    <center>
+        <TableView fx:id="table"
+                   style="-fx-background-color:white; -fx-border-color:#cccccc;"
+                   prefWidth="1000" prefHeight="600">
+
+            <columns>
+                <TableColumn text="ID" prefWidth="100"/>
+                <TableColumn text="Doctor ID" prefWidth="150"/>
+                <TableColumn text="Patient" prefWidth="250"/>
+                <TableColumn text="Date" prefWidth="150"/>
+                <TableColumn text="Time" prefWidth="150"/>
+                <TableColumn text="Status" prefWidth="150"/>
+            </columns>
+
+        </TableView>
+    </center>
+
+</BorderPane>

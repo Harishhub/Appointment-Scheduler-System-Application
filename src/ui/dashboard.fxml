@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.DashboardController"
+            prefWidth="900" prefHeight="600"
+            style="-fx-background-color:#f2f4f8;">
+
+    <children>
+
+        <VBox alignment="CENTER" spacing="25"
+              AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+            <Label text="Dashboard"
+                   style="-fx-font-size:30; -fx-font-weight:bold;" />
+
+            <Button text="Add Doctor" onAction="#openAddDoctor"
+                    prefWidth="260" prefHeight="50"
+                    style="-fx-background-color:#4a90e2; -fx-text-fill:white; -fx-background-radius:10;"/>
+            
+            
+            <Button text="View Doctors" onAction="#viewdoctor"
+                    prefWidth="260" prefHeight="50"
+                    style="-fx-background-color:#4a90e2; -fx-text-fill:white; -fx-background-radius:10;"/>
+
+            <Button text="Book Appointment" onAction="#openAddAppointment"
+                    prefWidth="260" prefHeight="50"
+                    style="-fx-background-color:#4a90e2; -fx-text-fill:white; -fx-background-radius:10;"/>
+
+            <Button text="View Appointments" onAction="#openViewAppointments"
+                    prefWidth="260" prefHeight="50"
+                    style="-fx-background-color:#4a90e2; -fx-text-fill:white; -fx-background-radius:10;"/>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

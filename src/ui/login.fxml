@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.LoginController"
+            prefWidth="800" prefHeight="500"
+            style="-fx-background-color:#e9eef6;">
+
+    <children>
+        <VBox alignment="CENTER" spacing="20"
+              AnchorPane.topAnchor="0" 
+              AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0" 
+              AnchorPane.rightAnchor="0">
+
+            <Label text="Appointment Scheduler"
+                   style="-fx-font-size:32; -fx-font-weight:bold;" />
+
+            <!-- INNER BOX TO CONTROL WIDTH -->
+            <VBox spacing="12" alignment="CENTER"
+                  maxWidth="260"
+                  style="-fx-padding: 10;">
+
+                <TextField fx:id="usernameField"
+                           promptText="Enter Username"
+                           prefWidth="200"
+                           maxWidth="200"
+                           style="-fx-background-radius:8; 
+                                  -fx-background-color:white;" />
+
+                <PasswordField fx:id="passwordField"
+                               promptText="Enter Password"
+                               prefWidth="200"
+                               maxWidth="200"
+                               style="-fx-background-radius:8;
+                                      -fx-background-color:white;" />
+
+                <Button text="Login" onAction="#login"
+                        prefWidth="120" prefHeight="38"
+                        style="-fx-background-color:#4a90e2; 
+                               -fx-text-fill:white; 
+                               -fx-background-radius:10;" />
+            </VBox>
+
+        </VBox>
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.AddDoctorController"
+            prefWidth="900" prefHeight="600"
+            style="-fx-background-color:#eef2f7;">
+
+    <children>
+
+        <VBox alignment="CENTER" spacing="20"
+              AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+            <Label text="Add Doctor"
+                   style="-fx-font-size:28; -fx-font-weight:bold;" />
+
+            <TextField fx:id="nameField" promptText="Doctor Name"
+                       prefWidth="300"
+                       style="-fx-background-color:white; -fx-background-radius:6;" />
+            
+            <TextField fx:id="phoneField" promptText="Phone"/>
+
+
+            <TextField fx:id="specializationField" promptText="Specialization"
+                       prefWidth="300"
+                       style="-fx-background-color:white; -fx-background-radius:6;" />
+
+            <Button text="Save Doctor" onAction="#saveDoctor"
+                    prefWidth="180" prefHeight="45"
+                    style="-fx-background-color:#4a90e2; -fx-text-fill:white; -fx-background-radius:10;" />
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

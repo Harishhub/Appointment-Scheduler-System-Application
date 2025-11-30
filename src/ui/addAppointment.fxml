@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.AddAppointmentController"
+            prefWidth="900" prefHeight="600"
+            style="-fx-background-color:#edf1f6;">
+
+    <children>
+
+        <VBox alignment="CENTER" spacing="20"
+              AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+            <Label text="Book Appointment"
+                   style="-fx-font-size:28; -fx-font-weight:bold;" />
+
+            <ComboBox fx:id="doctorBox" promptText="Select Doctor"
+                      prefWidth="300"
+                      style="-fx-background-color:white;"/>
+
+            <TextField fx:id="patientField" promptText="Patient Name"
+                       prefWidth="300"
+                       style="-fx-background-color:white;" />
+
+            <DatePicker fx:id="datePicker" prefWidth="300"
+                        style="-fx-background-color:white;" />
+
+            <ComboBox fx:id="timeBox" promptText="Select Time"
+                      prefWidth="300"
+                      style="-fx-background-color:white;" />
+
+            <Button text="Save Appointment" onAction="#saveAppointment"
+                    prefWidth="200" prefHeight="45"
+                    style="-fx-background-color:#4a90e2; -fx-text-fill:white; -fx-background-radius:10;" />
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>
